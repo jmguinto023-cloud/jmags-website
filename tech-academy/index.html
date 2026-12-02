@@ -6,6 +6,31 @@
 <meta name="description" content="Preview the JMAGS Tech Academy TV Repair Visual Atlas, an illustrated field reference for TV technicians.">
 <link rel="canonical" href="https://jmagsappliances.tech/tech-academy/"><link rel="icon" href="/favicon.ico" sizes="any">
 <title>TV Repair Visual Atlas | JMAGS Tech Academy</title><link rel="stylesheet" href="./style.css?v=3">
+<style>
+.hero h1{font-size:clamp(3.05rem,6.1vw,6.4rem);line-height:.99;max-width:12ch}
+.hero .deck{max-width:43ch}
+.hero .cover-stage{aspect-ratio:5/4.8}
+.case-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(1.25rem,6vw,5rem)}
+.case-grid .sample-link{display:block}
+.case-grid figcaption{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem}
+.case-grid figcaption strong{display:block}
+.case-grid .sample-art{background:radial-gradient(ellipse at 50% 35%,#52604c,#263139 70%);padding:clamp(.85rem,3vw,1.6rem)}
+.case-grid .sample-art img{width:min(100%,350px)}
+.case-steps{display:grid;gap:0;margin-top:1.2rem}
+.case-steps div{border-top:1px solid var(--line);padding:.85rem 0}
+.case-steps dt{font-weight:700;color:var(--light)}
+.case-steps dd{color:var(--muted);margin-top:.15rem}
+.fundamentals{margin-top:1.3rem;border-top:1px solid var(--line)}
+.fundamentals .sample-link{display:grid;grid-template-columns:3.25rem 1fr;align-items:center;gap:1rem;padding:.8rem;margin:.65rem 0 0}
+.fundamentals img{width:3.25rem}
+.edition.paid{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(1.5rem,6vw,5rem)}
+.paid aside{border-color:#849c65;background:linear-gradient(150deg,#172625,#101a27 70%);box-shadow:0 22px 55px #0004}
+.price{color:var(--light);font:400 clamp(2.6rem,6vw,4rem)/1 var(--serif);margin-top:1.25rem}
+.price span{font:700 .95rem/1 system-ui,sans-serif;color:var(--accent);letter-spacing:.08em}
+.availability{border-top:1px solid var(--line);margin-top:1.25rem;padding-top:1rem}
+@media(max-width:780px){.case-grid,.edition.paid{grid-template-columns:1fr}}
+@media(max-width:550px){.hero h1{font-size:clamp(2.85rem,11vw,3.6rem)}.hero .cover-stage{aspect-ratio:5/4.15}.case-grid figcaption{flex-wrap:wrap}.case-grid .sample-art img{width:100%}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -16,19 +41,37 @@
 <main id="main" tabindex="-1">
 <section class="shell hero" aria-labelledby="title">
 <div class="hero-copy">
-<p class="label">FOR TV REPAIR TECHNICIANS</p>
-<h1 id="title">TV Repair<br><em>Visual Atlas</em></h1>
-<p class="deck">Sound but no picture? No standby light? The same symptom can point to several parts. Use this visual reference to work through the evidence before deciding what to replace.</p>
-<div class="hero-actions"><a class="button fill" href="#sample">See the free preview</a><a class="quiet" href="#edition">See pricing &amp; offers</a></div>
-<p class="micro">Read it free. No email or payment required.</p>
+<p class="label">TV REPAIR VISUAL ATLAS</p>
+<h1 id="title">Diagnose the fault <em>before you replace the part.</em></h1>
+<p class="deck">An illustrated bench reference for LED-backlit LCD TV repair. Recognize the boards, work from the symptom, and decide what evidence you need before swapping parts.</p>
+<div class="hero-actions"><a class="button fill" href="#sample">See a Sample Diagnosis</a></div>
+<p class="micro">Free preview. No email or payment required.</p>
 </div>
 <figure class="cover">
 <div class="cover-stage"><img src="./assets/cover.webp" width="680" height="962" fetchpriority="high" alt="TV Repair Visual Atlas draft cover, showing illustrated circuit boards and display components"></div>
 <figcaption>Draft cover · AI-generated component illustrations</figcaption>
 </figure>
 </section>
+<section id="sample" class="sample section" aria-labelledby="sample-title"><div class="shell">
+<div class="sample-heading"><div><p class="label">FREE PREVIEW · SIMULATED CASE</p><h2 id="sample-title">Sound but no picture?</h2></div><p>See how the Atlas turns a familiar symptom into a diagnostic decision.</p></div>
+<div class="case-grid">
+<a class="sample-link" href="./assets/simulated-case.webp" data-title="Sound but no picture">
+<figure><div class="sample-art"><img src="./assets/simulated-case.webp" width="880" height="1245" loading="lazy" alt="Atlas sample page showing a simulated black-screen case with sound and the observations used to narrow down the fault"></div>
+<figcaption><span><span class="label">WORKSHOP CASE · PAGE 71</span><strong>Sound but no picture</strong></span><span class="open-label">Read full-size page</span></figcaption></figure></a>
+<div><p class="label">FROM SYMPTOM TO EVIDENCE</p>
+<dl class="case-steps">
+<div><dt>What you know</dt><dd>The TV plays sound, but the screen looks black. That alone doesn’t identify a failed part.</dd></div>
+<div><dt>What narrows it down</dt><dd>In this simulated case, a faint image points toward the backlight system rather than an absent picture signal.</dd></div>
+<div><dt>What you still need to confirm</dt><dd>The observation doesn’t tell you whether the LED strips, driver, wiring, or control signal are at fault. Check the model-specific evidence before ordering parts.</dd></div>
+</dl>
+<div class="preview-next"><a class="button fill" href="./assets/atlas-sample-pages.pdf" download="JMAGS-TV-Repair-Visual-Atlas-Sample-Pages.pdf">Download the free 2-page PDF</a></div>
+<p class="micro">No email required. Includes the case and a page on how LED TVs work.</p>
+<details class="fundamentals"><summary>Also preview: How an LED TV works</summary>
+<a class="sample-link" href="./assets/fundamentals.webp" data-title="How an LED TV works"><img src="./assets/fundamentals.webp" width="880" height="1245" loading="lazy" alt="Illustrated display layers and backlights"><span>Open the full foundations page</span></a>
+</details></div></div>
+<p class="caption">The artwork is AI-generated. The case is a simulated teaching example, not a JMAGS customer repair.</p>
+</div></section>
 <div class="facts"><dl class="shell"><div><dt>Chapters</dt><dd>10</dd></div><div><dt>Illustrated pages</dt><dd>74</dd></div><div><dt>Fault guides</dt><dd>20</dd></div><div><dt>Edition</dt><dd>English PDF</dd></div></dl></div>
-
 <section id="inside" class="shell section contents">
 <div class="section-intro"><p class="label">THE DIAGNOSTIC METHOD</p><h2>Start with the symptom.</h2><p>A dark screen with working sound doesn’t identify a bad backlight by itself. The Atlas shows how to separate similar symptoms and decide what evidence you need next.</p></div>
 <div class="method">
@@ -41,37 +84,22 @@
 </ol></details>
 </section>
 
-<section id="sample" class="sample section"><div class="shell">
-<div class="sample-heading"><div><p class="label">FREE PREVIEW</p><h2>Try two pages at your bench.</h2></div><p>See how the Atlas explains a display system and walks through a simulated fault. Tap a page to read it full size.</p></div>
-<div class="samples">
-<a class="sample-link" href="./assets/fundamentals.webp" data-title="How an LED TV works">
-<figure><div class="sample-art"><img src="./assets/fundamentals.webp" width="880" height="1245" loading="lazy" alt="Sample page on LED TV fundamentals, with illustrated display layers and backlights"></div>
-<figcaption><span><span class="label">FOUNDATIONS · PAGE 04</span><strong>How an LED TV works</strong></span><span class="open-label">Open page</span></figcaption></figure></a>
-<a class="sample-link" href="./assets/simulated-case.webp" data-title="Sound present, no picture">
-<figure><div class="sample-art"><img src="./assets/simulated-case.webp" width="880" height="1245" loading="lazy" alt="Sample page from a simulated black screen with sound training case"></div>
-<figcaption><span><span class="label">SIMULATED CASE · PAGE 71</span><strong>Sound present, no picture</strong></span><span class="open-label">Open page</span></figcaption></figure></a>
-</div>
-<p class="caption">The artwork is AI-generated. All four workshop cases are simulated teaching examples, not verified JMAGS customer repairs.</p>
-<div class="preview-next"><a class="button fill" href="./assets/atlas-sample-pages.pdf" download="JMAGS-TV-Repair-Visual-Atlas-Sample-Pages.pdf">Download the 2-page PDF</a><a class="quiet" href="#edition">Compare both offers</a></div>
-</div></section>
-
 <section id="edition" class="shell section" aria-labelledby="offer-title">
-<div class="section-intro"><p class="label">PRICING &amp; OFFERS</p><h2 id="offer-title">Start free. Get the full Atlas at launch.</h2><p>Try the diagnostic approach before deciding whether the full reference belongs on your bench.</p></div>
-<div class="edition" style="margin-top:1.75rem;align-items:stretch">
-<aside aria-labelledby="sample-offer"><p class="label">AVAILABLE NOW</p><h3 id="sample-offer">Free sample</h3><p><strong>$0 USD</strong> · Two-page PDF</p>
-<ul class="offer-list"><li>How an LED TV works</li><li>Simulated case: sound present, no picture</li></ul>
-<a class="button outline" href="./assets/atlas-sample-pages.pdf" download="JMAGS-TV-Repair-Visual-Atlas-Sample-Pages.pdf">Download free sample</a>
-<p class="micro">No email or payment required.</p></aside>
-<aside aria-labelledby="atlas-offer"><p class="label">PLANNED LAUNCH PRICE</p><h3 id="atlas-offer">Full Visual Atlas</h3><p><strong>$19.99 USD</strong> · One-time purchase at launch</p>
-<ul class="offer-list"><li><strong>74 illustrated pages</strong> in an English-language PDF</li><li><strong>10 chapters and 20 fault guides</strong> for common TV symptoms</li><li><strong>4 simulated workshop cases</strong> and a blank repair record</li></ul>
-<p class="micro"><strong>Coming soon.</strong> The price is planned and checkout is not open.</p></aside>
+<div class="edition paid">
+<div class="section-intro"><p class="label">PRICING &amp; OFFER</p><h2 id="offer-title">Keep the full Atlas at your bench.</h2><p>For electronics students and repair technicians who want a visual reference for identifying boards and working through common faults. This is a downloadable reference, not a course or certification.</p></div>
+<aside aria-labelledby="atlas-offer"><p class="label">PLANNED LAUNCH PRICE</p><h3 id="atlas-offer">Full Visual Atlas</h3><p class="price">$19.99 <span>USD</span></p><p class="micro">One-time purchase at launch · English PDF</p>
+<ul class="offer-list"><li><strong>74 illustrated pages</strong> across 10 chapters</li><li><strong>20 fault guides</strong> organized around common TV symptoms</li><li><strong>4 simulated workshop cases</strong> that walk through the evidence</li><li><strong>Printable repair record</strong> for symptoms, tests, and results</li></ul>
+<p class="availability"><strong>Coming soon. Checkout is not open.</strong></p>
+<p class="micro"><a class="quiet" href="#sample">Read the free sample first</a></p></aside>
 </div>
 <p class="caption">Use alongside qualified training and the service documentation for the exact model.</p>
 </section>
 <section class="shell faq" aria-labelledby="faq"><h2 id="faq">Common questions</h2>
 <details><summary>Does it cover OLED or plasma TVs?</summary><p>No. It focuses on LED-backlit LCD TVs, including Smart TVs that use this display technology.</p></details>
 <details><summary>Are the workshop cases actual JMAGS jobs?</summary><p>No. The four scenarios use simulated findings and illustrated outcomes to demonstrate diagnostic reasoning.</p></details>
-<details><summary>Can I buy the full Atlas here?</summary><p>Not yet. This is a preview, and checkout is not enabled.</p></details>
+<details><summary>What will I receive when the Atlas launches?</summary><p>One downloadable, English-language PDF with 74 illustrated pages and a blank repair record you can print. It is not a printed book, video course, or certification.</p></details>
+<details><summary>Is it suitable for beginners?</summary><p>Electronics students can use the illustrated foundations to learn what the boards do. Hands-on diagnosis and repair require appropriate training, safety practices, and the service documentation for the exact model.</p></details>
+<details><summary>Can I buy the full Atlas here?</summary><p>Not yet. The free sample is available now. The launch price is planned and checkout is not enabled.</p></details>
 </section>
 </main>
 <footer><div class="shell foot"><span><strong>JMAGS Tech Academy</strong><br>Learn. Diagnose. Repair.</span><a href="/">JMAGS Appliances</a></div></footer>
